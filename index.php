@@ -76,8 +76,6 @@ $router->add('GET', 'api/check-login', 'ApiController@checkLogin');
 $router->add('GET', 'unauthorized', function () {
     require_once 'views/unauthorized.php';
 });
-$router->add('GET', 'api/leaderboard', 'ApiController@leaderboard');
-$router->add('POST', 'api/check-email', 'ApiController@checkEmail');
 
 $method = $_SERVER['REQUEST_METHOD'];
 $router->dispatch($method, $url);

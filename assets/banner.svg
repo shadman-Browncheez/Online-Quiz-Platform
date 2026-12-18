@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs>
+ <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f46e5"/><stop offset="1" stop-color="#9333ea"/></linearGradient>
+ <radialGradient id="r" cx="0.85" cy="0.2" r="0.6"><stop offset="0" stop-color="#fff" stop-opacity="0.25"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+ <pattern id="d" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#fff" fill-opacity="0.10"/></pattern>
+</defs>
+<rect width="1280" height="320" rx="24" fill="url(#g)"/>
+<rect width="1280" height="320" rx="24" fill="url(#d)"/>
+<rect width="1280" height="320" rx="24" fill="url(#r)"/>
+<circle cx="1120" cy="160" r="112" fill="#fff" fill-opacity="0.12"/>
+<circle cx="1120" cy="160" r="84" fill="#fff" fill-opacity="0.14"/>
+<text x="1120" y="190" text-anchor="middle" font-size="84">📚</text>
+<text x="80" y="120" font-size="58" font-weight="800" fill="#fff">Online Quiz Platform</text>
+<text x="82" y="172" font-size="24" fill="#fff" fill-opacity="0.9">Role-based learning &amp; quiz system — students, instructors, TAs, admins</text>
+<g transform="translate(80,228)"><rect width="88" height="40" rx="20" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.35"/><text x="44.0" y="26" text-anchor="middle" font-size="17" font-weight="600" fill="#fff">PHP 8</text></g><g transform="translate(182,228)"><rect width="88" height="40" rx="20" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.35"/><text x="44.0" y="26" text-anchor="middle" font-size="17" font-weight="600" fill="#fff">MySQL</text></g><g transform="translate(284,228)"><rect width="67" height="40" rx="20" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.35"/><text x="33.5" y="26" text-anchor="middle" font-size="17" font-weight="600" fill="#fff">MVC</text></g><g transform="translate(365,228)"><rect width="141" height="40" rx="20" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.35"/><text x="70.5" y="26" text-anchor="middle" font-size="17" font-weight="600" fill="#fff">JavaScript</text></g><g transform="translate(520,228)"><rect width="78" height="40" rx="20" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.35"/><text x="39.0" y="26" text-anchor="middle" font-size="17" font-weight="600" fill="#fff">CSS3</text></g>
+</svg>

@@ -1,0 +1,14 @@
+# Uploaded profile pictures
+uploads/*
+!uploads/.gitkeep
+
+# Local overrides / secrets
+.env
+config/database.local.php
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.save
